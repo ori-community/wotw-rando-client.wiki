@@ -1,0 +1,10 @@
+Main pages
+* [Home](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki)
+* [New features](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/New-features)
+* [Installation](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Installation)
+* [Launching the randomizer](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Launching-the-randomizer)
+* [Seed generation](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Seed-generation)
+* [Logic groups](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Logic-groups)
+* [Settings](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Settings)
+* [Keybinds](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Keybinds)
+* [Tutorials](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Tutorials)
