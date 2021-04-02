@@ -1,5 +1,11 @@
 After [installing the randomizer](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Installation), you need to get a .wotwr file. These files contain the necessary information for your randomized playthrough, like the location of each item. You can generate these files yourself by using the [seed generator](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Seed-generation).
 
+For beginners, we recommend to play with these settings. You can chose to disable Force Wisps which is a [goal mode](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Goal-modes) which will prevent you from entering the last Willow room before you collected all 5 wisps.
+
+![](https://i.imgur.com/PqxWEZh.png)
+
+***
+
 After you get your first .wotwr file, you want to double click on it. It should ask you which program you want to use in order to open this type of file. Choose to browse for more apps on your computer and search the file WotwRando.exe which is located in your randomizer installation folder. Once you associated .wotwr files to the randomizer executor, you shouldn’t have to do it again and simply double clicking on a .wotwr will launch the randomizer.
 
 The randomizer will then launch Ori and the Will of the Wisps. If it takes too long, the randomizer will fail to launch but the vanilla game will most likely launch itself nonetheless so make sure Steam is already opened before launching the randomizer.

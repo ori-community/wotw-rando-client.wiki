@@ -8,7 +8,7 @@ This wiki includes lots of information to help install the game, understand the 
 
 * [New features](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/New-features)
 * [Installation](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Installation)
-* [Launching the randomizer](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Launching-the-randomizer)
+* [How to start](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/How-to-start)
 * [Seed generation](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Seed-generation)
 * [Logic guide](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Logic-groups)
 * [Settings](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Settings)
