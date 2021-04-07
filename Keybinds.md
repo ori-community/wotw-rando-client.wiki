@@ -25,7 +25,7 @@ Don’t forget to reload your game after you modify this file. Avoid using the i
 
 ## Third party software
 
-There is a bunch of third party software you can use to bind your actions. The most popular one being [AutoHotKe](https://www.autohotkey.com/) which let you run a script in which you can specify what binds you want. AutoHotKey can also support macros so it is more versatile than the KeyRebinding file from Ori and the Will of the Wisps. You can learn how to use this tool be reading the [documentation](https://www.autohotkey.com/docs/AutoHotkey.htm).
+There is a bunch of third party software you can use to bind your actions. The most popular one being [AutoHotKey](https://www.autohotkey.com/) which let you run a script in which you can specify what binds you want. AutoHotKey can also support macros so it is more versatile than the KeyRebinding file from Ori and the Will of the Wisps. You can learn how to use this tool be reading the [documentation](https://www.autohotkey.com/docs/AutoHotkey.htm).
 
 # Controllers
 
