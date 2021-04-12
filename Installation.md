@@ -1,7 +1,14 @@
-First, you will need the latest version of Ori and the Will of the Wisps so make sure your game is up to date. Then, download the lastest WotWRando.exe from [this page](https://github.com/sparkle-preference/OriWotwRandomizerClient/releases). Launch this file file to install the randomizer. The folder in which you install it doesn't matter but remember where you installed it since you will be launching the mod from this folder.
+# Prerequisites
+The OriWotw Randomizer requires the latest version of the game on PC (either windows store or steam is fine). It also requires Java 8 for seed generation. 
 
-# Steam
-Since the randomizer needs to launch Ori and the Will of the Wisps, it needs to know where your steam installation folder is so it can ask it to launch the game. If you installed Steam in a non-default location, the randomizer installer will ask you this path. You will be able to change the Steam path later through [the settings](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Settings) if needed.
+# Download
+Download the lastest WotWRando.exe from [this page](https://github.com/sparkle-preference/OriWotwRandomizerClient/releases/latest). Launch this file to install the randomizer. Remember where you installed it, since you will be launching the mod from this folder.
 
-# Windows Store
-The randomizer will ask you where your Steam folder is. This shouldn't be important so you can give it another path if you don't have Steam installed. When the randomizer has finished to install, open [the settings](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Settings) by either clicking the Settings button or launching RandoSettings.exe from the randomizer installation folder and check the _Use Windows Store_ option.
+## Steam
+Since the randomizer needs to launch Ori and the Will of the Wisps, it needs to know where your steam installation folder is. If you installed Steam in a non-default location, the randomizer installer will ask you this path. You can change the Steam path later in your [settings](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Settings) if needed.
+
+## Windows Store
+The randomizer should automatically detect that you have the windows store version of the game and prompt you to install the randomizer for it. If it does not, after installing, you can open [the settings](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Settings) by either clicking the Settings button or launching RandoSettings.exe from the randomizer installation folder. Look for the the _Use Windows Store_ option.
+
+# After Installation
+Check out the [getting started](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/How-to-start) page for suggestions on how to generate your first seed.
