@@ -2,7 +2,7 @@ After [installing the randomizer](https://github.com/sparkle-preference/OriWotwR
 
 For beginners, we recommend to play with these settings. You can chose to disable Force Wisps which is a [goal mode](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Goal-modes) preventing you from entering the last Willow room before you collected all 5 wisps.
 
-![](https://i.imgur.com/PqxWEZh.png)
+![](https://i.imgur.com/srlIpMG.png)
 
 ***
 
