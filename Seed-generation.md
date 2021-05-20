@@ -27,9 +27,9 @@ Choose where you want to start your seed from. All seeds will start on a Spirit 
 
 ## Miscellaneous options
 These options change the item pool of the randomizer
-* Launch on Seir places the skill Launch on the Seir pickup so you will need to get all wisps before getting Launch. Launch will not appear in the regular item pool.
+* Launch on Seir places the skill Launch on the Seir pickup so you will need to get all wisps before getting Launch. Launch won't appear on another item.
 * [Zone Hints](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Hints) replaces the pickup you get by buying the map from Lupo in each area with a hint telling you how many key items are in the area. Lupo and Opher will also sell hints giving the area in which some skills are located.
-* Items on Quests gives you items when progressing and completing quests. Without this option, quests won't give you anything beside quest's object such as the wisps.
+* Items on Quests gives you items when progressing and completing quests. Without this option, quests won't give you anything besides the quest's object such as the wisps.
 * [Bonus Items](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/New-items) adds rando exclusive items like an extra air dash, health and energy regen, and weapon upgrades. Weapon upgrades are sold by Opher.
 * Teleporters add items in the item pool which unlock teleporters. The randomizer can ask you to activate a teleporter through one of these items and teleport to that newly unlocked teleporter to continue the seed.
 * Race Mode generates a spoiler-free version of the seed. It also disables some function like the logic filter.

@@ -8,7 +8,7 @@ Using Sword or Hammer aerial combo lets you hover. Simply spam your attack butto
 
 # Up slash
 
-When doing an up slash, Ori gets a bit of height. This can be used to reach higher up platforms. Hammer’s up slash gets more height than Sword’s up slash. If you try to do a second up slash before touching the ground, you will not get any height from it.
+When doing an up slash, Ori gains a bit of height. This can be used to reach higher platforms. Hammer’s up slash gets more height than Sword’s up slash. If you try to do a second up slash before touching the ground, you will not gain any height from it.
 
 
 ![](https://i.giphy.com/media/9V8VknHsmF0ctCiYKc/giphy.webp) 

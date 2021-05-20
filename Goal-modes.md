@@ -8,7 +8,7 @@ In this mode, you will have to visit all 14 ancestral trees and collect their pi
 Force Wisps adds the requirement to collect all the wisps. These wisps are the Voice (from Kwolok in Kwolok’s Hollow), the 3 wisps from Depths, Reach and Pools plus the final one from Wastes.
 
 # Force Quests 
-Force Quests adds the requirement to finish every quest in the game. This includes all main quests but also every side quest including Hand to Hand and Rebuilding the Glades. You can view your quest progress on the map screen. Maybe add quests locations, which I don’t know
+Force Quests adds the requirement to finish every quest in the game. This includes all main quests but also every side quest including Hand to Hand and Rebuilding the Glades. You can view your quest progress on the map screen.
 
 # World Tour 
-World Tour adds one pickup called a [relic](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/New-items) in some areas. You need to collect the relic in every zone that has one. The number of relics can vary greatly from one seed to another. You can tell if a zone has a relic by pressing [Alt+P](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Randomizer's-special-commands). If the name of an area is red, it means you have already collected its relic.
+World Tour adds one pickup called a [relic](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/New-items) in some areas. You need to collect the relic in every zone that has one. The number of relics can vary greatly from one seed to another. You can tell if a zone has a relic by pressing [Alt+P](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Randomizer's-special-commands) or opening your map. If the name of an area is red, it means you have already collected its relic. Orange text indicates the area you are currently in (if you haven’t collected its relic).
