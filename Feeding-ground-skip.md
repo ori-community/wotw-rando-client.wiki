@@ -1,3 +1,3 @@
 hello!
 
-![](https://media4.giphy.com/media/vz4aQRytE31akgjT5l/giphy.gif)
+![](https://media.giphy.com/media/vz4aQRytE31akgjT5l/giphy-downsized-large.gif)
