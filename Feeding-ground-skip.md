@@ -1,3 +1,3 @@
 hello!
 
-![](https://gfycat.com/agonizingtangiblelaughingthrush)
+![](https://thumbs.gfycat.com/AgonizingTangibleLaughingthrush-size_restricted.gif)
