@@ -2,18 +2,12 @@ Movement in Ori and the Will of the Wisps is quite deep. There are a bunch of ad
 
 ***
 
-[Moki](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Moki) and above:
-
 * [Resetting aerial options](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Resetting-aerial-options)
-
-[Gorlek](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Gorlek) and above:
-
 * [Weapon movement](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Weapon-movement)
 * [Sentry as a fire source (glitch)](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Sentry-as-a-fire-source)
 * [Sentry jumps (glitch)](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Sentry-jump)
 * [Shuriken break (glitch)](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Shuriken-Break)
-
-[Unsafe](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Unsafe):
+* [Feeding Ground Skip (glitch)](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Feeding-Ground-skip)
 * [Bash glide](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Bash-glide)
 * [Dash ramp](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Dash-ramp)
 * [Sword pogo](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Sword-pogo)
