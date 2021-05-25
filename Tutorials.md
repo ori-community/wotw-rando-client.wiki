@@ -15,4 +15,4 @@ Movement in Ori and the Will of the Wisps is quite deep. There are a bunch of ad
 * [Grenade jumps](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Grenade-jumps)
 * [Glide jumps](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Glide-jump)
 * [Projectile redirection](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Projectile-redirection)
-* [Advance Launch techs](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Advance-Launch-techs)
+* [Advanced Launch tech](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Advanced-Launch-tech)
