@@ -26,4 +26,10 @@ To do so, you can use Burrow to pass under it.
 
 You can also pass over it with your aerial mobility. As long as you land further than these bones, you will be able to move freely in Feeding Ground. However, be careful: at Ori’s position in the first screenshot, you won’t be able to your abilities so make sure to have enough height so you can pass through that first trigger without touching the ground.
 
+This can be done with Launch from the ground
+
+![](https://thumbs.gfycat.com/KaleidoscopicEachArmadillo-size_restricted.gif)
+
+But if you don't have Launch, you will have to rely on glide, jumps and dash. You can hit the skulls on the ground with your sword in order to [reset your aerial options](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Resetting-aerial-options).
+
 ![](https://thumbs.gfycat.com/PoisedAnguishedEyra-size_restricted.gif)
