@@ -5,4 +5,4 @@ You can use the weapon wheel as a pause buffer. You want to unequip your ability
 
 Sentry and Blaze will still consume energy even if you cancel it but doing it with Flash won't use any energy. You can also chain them together to gain a lot of height. Everytime you close your weapon wheel, you won't be able to use your ability for a bit of time so make sure to reequip it as soon as possible.
 
-[](https://thumbs.gfycat.com/GlisteningAltruisticHorsemouse-size_restricted.gif)
+![](https://thumbs.gfycat.com/GlisteningAltruisticHorsemouse-size_restricted.gif)
