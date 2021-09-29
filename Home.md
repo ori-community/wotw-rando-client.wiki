@@ -1,16 +1,1 @@
-Welcome to the Ori and the Will of the Wisps randomizer wiki!
-
-This is a mod for the PC version of Ori and the Will of the Wisps which changes the location of pickups so when playing the randomizer, you will probably find skills when picking up a spirit light container! This mod greatly improves the replayability of the game and is playable by anyone who already finished the game once. For more advanced players, harder difficulties will ask you to progress by using more advanced movement options or glitches.
-
-This wiki includes lots of information to help install the game, understand the options for seed generation, and learn about all the new things included in this mod.
-
-***
-
-* [New features](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/New-features)
-* [Installation](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Installation)
-* [How to start](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/How-to-start)
-* [Seed generation](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Seed-generation)
-* [Logic guide](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Logic-groups)
-* [Settings](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Settings)
-* [Keybinds](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Keybinds)
-* [Tutorials](https://github.com/sparkle-preference/OriWotwRandomizerClient/wiki/Tutorials)
+The wotw randomizer now has a dedicated wiki at [wiki.orirando.com](https://wiki.orirando.com/)
